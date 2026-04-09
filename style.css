@@ -34,6 +34,14 @@ header h1 {
   padding: 20px;
 }
 
+.edit-mode {
+  color: #ccc;
+}
+
+img {
+  width: 30px;
+}
+
 /* Form & Input */
 .form-input {
   width: 100%;
